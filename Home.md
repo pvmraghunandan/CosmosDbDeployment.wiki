@@ -31,12 +31,14 @@ The database collection can have one or more document collections and users. Eac
 *   Resource Units: Resource Units to provision
 *   Partitioned: Denotes whether collection is single partitioned or multi partitioned
 *   PartitionKey: Applicable for Partitioned collection and denotes partition key
-*   TTL: TTL Setting on collection. By default, TTL is disabled in document collection.
+*   TTL: Time to Live (TTL) Setting on collection. By default, TTL is disabled in document collection.
 *   Indexing Mode: Supports twoindexing modes : Consistent = 1, Lazy = 2\. Default indexing mode is consistent
 *   Excluded Paths: JPaths excluded from document indexing
 *   Included Paths: JPaths included for document indexing
 *	RangeIndex Included Paths : Paths for Range Index
 *   Stored Procedures: List of Relative/Absolute Paths of Node JS Scripts
+
+For more details on configuring throughput, refer to official [documentation](https://docs.microsoft.com/en-us/azure/cosmos-db/set-throughput) 
 
 #### Interface Specification
 
