@@ -74,3 +74,4 @@ setupUser --DocumentDbConnectionString="DocumentDbConnectinString" --DatabaseNam
 Example Command is
 
 CosmosDb.Deployment.Console setupUser --DocumentDbConnectionString=" AccountEndpoint=[https://contoso.documents.azure.com:443/;AccountKey=RTYLJYUIJ65HJlDjLszvnqFsFGHXwM7u1npcaJaSiub8dEtSDoPvD2QZ5ZkjYim1XQQdjvldoGHTYr0cb3bw==](https://contoso.documents.azure.com:443/;AccountKey=RTYLJYUIJ65HJlDjLszvnqFsFGHXwM7u1npcaJaSiub8dEtSDoPvD2QZ5ZkjYim1XQQdjvldoGHTYr0cb3bw==);" --DatabaseName="contoso1" --UserName="user1" --resourceLink="/dbs/contoso1/colls/coll1" --permissionMode="All" --ConfigurationFilePath="Content\ConfigurationSettings.json"
+
