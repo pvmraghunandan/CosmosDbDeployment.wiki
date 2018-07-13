@@ -61,19 +61,19 @@ Console application has two modes as explained below
 
 This mode is used to setup document db by reading the config file. The command to use is
 
-setupDocumentDb --DocumentDbConnectionString="DocumentDbConnectionString" --ConfigurationFilePath="Path to configurationFile” –ShouldUpdate
+`setupDocumentDb --DocumentDbConnectionString="DocumentDbConnectionString" --ConfigurationFilePath="Path to configurationFile” –ShouldUpdate`
 
 _**Example Command is**_
 
-CosmosDb.Deployment.Console setupDocumentDb --DocumentDbConnectionString=" AccountEndpoint=[https://contoso.documents.azure.com:443/;AccountKey=RTYLJYUIJ65HJlDjLszvnqFsFGHXwM7u1npcaJaSiub8dEtSDoPvD2QZ5ZkjYim1XQQdjvldoGHTYr0cb3bw==](https://contoso.documents.azure.com:443/;AccountKey=RTYLJYUIJ65HJlDjLszvnqFsFGHXwM7u1npcaJaSiub8dEtSDoPvD2QZ5ZkjYim1XQQdjvldoGHTYr0cb3bw==);" --ConfigurationFilePath=" Content\ConfigurationSettings.json” –ShouldUpdate
+`CosmosDb.Deployment.Console setupDocumentDb --DocumentDbConnectionString=" AccountEndpoint=[https://contoso.documents.azure.com:443/;AccountKey=RTYLJYUIJ65HJlDjLszvnqFsFGHXwM7u1npcaJaSiub8dEtSDoPvD2QZ5ZkjYim1XQQdjvldoGHTYr0cb3bw==](https://contoso.documents.azure.com:443/;AccountKey=RTYLJYUIJ65HJlDjLszvnqFsFGHXwM7u1npcaJaSiub8dEtSDoPvD2QZ5ZkjYim1XQQdjvldoGHTYr0cb3bw==);" --ConfigurationFilePath=" Content\ConfigurationSettings.json” –ShouldUpdate`
 
 *   Setup User:
 
 This mode is used to setup user in document db account. The command to use is
 
-setupUser --DocumentDbConnectionString="DocumentDbConnectinString" --DatabaseName="DbName" --UserName="UserName" --resourceLink="ResourceLink" --permissionMode="Mode" --ConfigurationFilePath="ConfigFilePath"
+`setupUser --DocumentDbConnectionString="DocumentDbConnectinString" --DatabaseName="DbName" --UserName="UserName" --resourceLink="ResourceLink" --permissionMode="Mode" --ConfigurationFilePath="ConfigFilePath"`
 
 _**Example Command is**_
 
-CosmosDb.Deployment.Console setupUser --DocumentDbConnectionString=" AccountEndpoint=[https://contoso.documents.azure.com:443/;AccountKey=RTYLJYUIJ65HJlDjLszvnqFsFGHXwM7u1npcaJaSiub8dEtSDoPvD2QZ5ZkjYim1XQQdjvldoGHTYr0cb3bw==](https://contoso.documents.azure.com:443/;AccountKey=RTYLJYUIJ65HJlDjLszvnqFsFGHXwM7u1npcaJaSiub8dEtSDoPvD2QZ5ZkjYim1XQQdjvldoGHTYr0cb3bw==);" --DatabaseName="contoso1" --UserName="user1" --resourceLink="/dbs/contoso1/colls/coll1" --permissionMode="All" --ConfigurationFilePath="Content\ConfigurationSettings.json"
+`CosmosDb.Deployment.Console setupUser --DocumentDbConnectionString=" AccountEndpoint=[https://contoso.documents.azure.com:443/;AccountKey=RTYLJYUIJ65HJlDjLszvnqFsFGHXwM7u1npcaJaSiub8dEtSDoPvD2QZ5ZkjYim1XQQdjvldoGHTYr0cb3bw==](https://contoso.documents.azure.com:443/;AccountKey=RTYLJYUIJ65HJlDjLszvnqFsFGHXwM7u1npcaJaSiub8dEtSDoPvD2QZ5ZkjYim1XQQdjvldoGHTYr0cb3bw==);" --DatabaseName="contoso1" --UserName="user1" --resourceLink="/dbs/contoso1/colls/coll1" --permissionMode="All" --ConfigurationFilePath="Content\ConfigurationSettings.json"`
 
